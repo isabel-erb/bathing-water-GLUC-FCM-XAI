@@ -4,6 +4,7 @@ matplotlib
 scikit-learn
 tensorflow
 keras
+seaborn
 shap
 scipy
 statsmodels
