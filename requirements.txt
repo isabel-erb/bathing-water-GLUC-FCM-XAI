@@ -1,1 +1,11 @@
-
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+keras
+shap
+scipy
+statsmodels
+ipython
+openpyxl
